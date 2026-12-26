@@ -1,0 +1,12 @@
+local TARGETS = {
+    [100118511649316] = "https://api.aegisloader.com/loader/rMVj4HaoFB",
+    [15278322858]    = "https://api.aegisloader.com/loader/bpGPDoSUA8",
+    [14216737767]    = "https://api.aegisloader.com/loader/ZCXyRyxTkV",
+    [9528010]        = "https://api.aegisloader.com/loader/BxZ83AZYPj",
+}
+
+local url = TARGETS[game.PlaceId] or TARGETS[game.GameId]
+
+if url then
+    loadstring(game:HttpGet(url))()
+end
